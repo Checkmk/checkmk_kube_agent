@@ -14,7 +14,7 @@ requirements = [
     "fastapi==0.141.1",
     "pydantic==2.13.5",
     "requests==2.34.2",
-    "urllib3==2.7.0",
+    "urllib3==2.8.0",
     "uvicorn==0.52.4",
     "uvicorn-worker==0.4.0",
     "gunicorn==26.2.0",
