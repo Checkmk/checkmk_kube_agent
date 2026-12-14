@@ -1,4 +1,4 @@
-FROM artifacts.lan.tribe29.com:4000/cadvisor:0.60.5 AS release
+FROM ghcr-int-registry.lan.checkmk.net/google/cadvisor:v0.61.1 AS release
 ARG GIT_HASH
 RUN apk --no-cache upgrade --purge && \
     rm -rf /tmp/* && \

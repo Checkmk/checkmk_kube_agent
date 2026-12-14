@@ -3,9 +3,9 @@ ARG HELM_VERSION="4.1.4"
 ARG TRIVY_VERSION="0.70.0"
 
 ARG CHECKMK_AGENT_VERSION
-FROM checkmk/check-mk-raw:"$CHECKMK_AGENT_VERSION" AS checkmk
+FROM checkmk/check-mk-community:"$CHECKMK_AGENT_VERSION" AS checkmk
 
-FROM artifacts.lan.tribe29.com:4000/python:3.14-alpine AS base
+FROM dockerhub-int-registry.lan.checkmk.net/python:3.14-alpine AS base
 # pciutils is used by mk_inventory.linux
 # coreutils is needed for the Checkmk agent to run properly
 # hadolint ignore=DL3018
